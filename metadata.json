@@ -1,0 +1,6 @@
+{
+  "name": "DC Menu",
+  "description": "An interactive, elegant, light-themed digital menu and online ordering platform for DC Filipino Restaurant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
