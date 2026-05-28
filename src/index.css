@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-primary: #7c3aed;
+  --color-brand-secondary: #9061f9;
+  --color-brand-green: #10b981;
+  --color-brand-dark: #111827;
+  --color-brand-light: #ffffff;
+}
+
+/* Custom styles for high quality aesthetics */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+/* Rounded decoration backing styling */
+.img-backing-orange {
+  position: absolute;
+  background-color: var(--color-brand-secondary);
+  border-radius: 2rem;
+  z-index: 0;
+}
+
+/* Dot leader helper for a classical menu layout */
+.dot-leader {
+  flex-grow: 1;
+  border-bottom: 2px dotted #e1ded7;
+  margin: 0 12px;
+  position: relative;
+  top: -4px;
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Gentle heartbeat animation for active badge */
+@keyframes soft-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.9; }
+}
+.badge-pulse {
+  animation: soft-pulse 2s ease-in-out infinite;
+}
+
